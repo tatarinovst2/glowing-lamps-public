@@ -1,6 +1,8 @@
 # Glowing Lamps (Unity Indie Project – Code Showcase)
 
-[Steam Link](https://store.steampowered.com/app/3652160/Glowing_Lamps/)
+![Screenshot](screenshot.png)
+
+To view the Steam game page, open [Steam Link](https://store.steampowered.com/app/3652160/Glowing_Lamps/).
 
 ## Overview
 
